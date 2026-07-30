@@ -1,0 +1,230 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-paper: #f4f0e7;
+  --color-paper-light: #faf8f3;
+  --color-stone: #d8cbb7;
+  --color-stone-dark: #9d8f7b;
+  --color-clay: #a65336;
+  --color-clay-dark: #763723;
+  --color-forest: #34483d;
+  --color-forest-dark: #223129;
+  --color-sky: #aebfca;
+  --color-ink: #202321;
+  --color-ink-soft: #555b56;
+  --color-line: #cec6b9;
+  --color-white: #ffffff;
+
+  --font-serif: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  --font-sans: var(--font-plex), "IBM Plex Sans", system-ui, sans-serif;
+
+  --breakpoint-xs: 375px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background-color: var(--color-clay);
+  color: var(--color-white);
+}
+
+.font-serif-display {
+  font-family: var(--font-serif);
+}
+
+.label-eyebrow {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.atlas-container {
+  max-width: 90rem;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.25rem;
+  padding-right: 1.25rem;
+}
+
+@media (min-width: 768px) {
+  .atlas-container {
+    padding-left: 2.5rem;
+    padding-right: 2.5rem;
+  }
+}
+
+.atlas-column {
+  max-width: 42rem;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.skip-link {
+  position: absolute;
+  left: -999px;
+  top: 0;
+  z-index: 100;
+  background: var(--color-forest);
+  color: var(--color-white);
+  padding: 0.75rem 1.25rem;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  letter-spacing: 0.05em;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+}
+
+a {
+  text-underline-offset: 3px;
+}
+
+.focus-ring:focus-visible,
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--color-clay);
+  outline-offset: 2px;
+}
+
+.prose-atlas {
+  font-family: var(--font-sans);
+  color: var(--color-ink);
+  font-size: 1.125rem;
+  line-height: 1.85;
+}
+
+.prose-atlas p {
+  margin-top: 1.5em;
+  margin-bottom: 1.5em;
+}
+
+.prose-atlas h2 {
+  font-family: var(--font-serif);
+  font-size: 1.75rem;
+  font-weight: 600;
+  margin-top: 2.5em;
+  margin-bottom: 0.75em;
+  color: var(--color-ink);
+}
+
+.prose-atlas h3 {
+  font-family: var(--font-serif);
+  font-size: 1.375rem;
+  font-weight: 600;
+  margin-top: 2em;
+  margin-bottom: 0.6em;
+}
+
+.prose-atlas blockquote {
+  border-left: 2px solid var(--color-clay);
+  padding-left: 1.5rem;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: 1.375rem;
+  line-height: 1.6;
+  color: var(--color-forest-dark);
+  margin: 2em 0;
+}
+
+.prose-atlas ul,
+.prose-atlas ol {
+  margin: 1.5em 0;
+  padding-left: 1.5rem;
+}
+
+.prose-atlas li {
+  margin: 0.5em 0;
+}
+
+.prose-atlas ul {
+  list-style-type: disc;
+}
+
+.prose-atlas ol {
+  list-style-type: decimal;
+}
+
+.prose-atlas a {
+  color: var(--color-clay-dark);
+  text-decoration: underline;
+}
+
+.prose-atlas strong {
+  color: var(--color-ink);
+  font-weight: 600;
+}
+
+.prose-atlas img {
+  width: 100%;
+  height: auto;
+  margin: 2em 0;
+}
+
+.prose-atlas figcaption {
+  font-family: var(--font-sans);
+  font-size: 0.8125rem;
+  color: var(--color-ink-soft);
+  margin-top: 0.5em;
+}
+
+@keyframes hero-zoom {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.02);
+  }
+}
+
+@keyframes fade-up {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero-image-motion {
+  animation: hero-zoom 16s ease-out forwards;
+}
+
+.fade-up {
+  animation: fade-up 0.9s ease-out both;
+}
+
+.fade-up-delay-1 {
+  animation-delay: 0.15s;
+}
+
+.fade-up-delay-2 {
+  animation-delay: 0.3s;
+}

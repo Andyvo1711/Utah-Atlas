@@ -1,0 +1,8 @@
+<svg width="1000" height="1250" viewBox="0 0 1000 1250" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1000" height="1250" fill="#d8cbb7"/>
+  <rect width="1000" height="1250" fill="none" stroke="#9d8f7b" stroke-width="2"/>
+  <path d="M0 900 L250 660 L480 820 L680 600 L1000 780 L1000 1250 L0 1250 Z" fill="#9d8f7b" opacity="0.55"/>
+  <path d="M0 1000 L220 820 L460 940 L700 780 L1000 960 L1000 1250 L0 1250 Z" fill="#34483d" opacity="0.35"/>
+  <circle cx="780" cy="280" r="70" fill="#faf8f3" opacity="0.6"/>
+  <text x="60" y="140" font-family="Georgia, serif" font-size="30" fill="#555b56" letter-spacing="2">UTAH ATLAS</text>
+</svg>
