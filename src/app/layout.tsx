@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Cormorant_Garamond, IBM_Plex_Sans } from "next/font/google";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import { buildMetadata, buildOrganizationJsonLd, buildWebsiteJsonLd, SITE_DESCRIPTION } from "@/lib/metadata";
+import { buildMetadata, getSiteUrl, buildOrganizationJsonLd, buildWebsiteJsonLd, SITE_DESCRIPTION } from "@/lib/metadata";
 import "./globals.css";
 
 const cormorant = Cormorant_Garamond({
@@ -19,11 +19,14 @@ const plexSans = IBM_Plex_Sans({
   display: "swap",
 });
 
-export const metadata: Metadata = buildMetadata({
+export const metadata: Metadata = {
+  metadataBase: new URL(getSiteUrl()),
+  ...buildMetadata({
   title: "Utah Atlas",
   description: SITE_DESCRIPTION,
   path: "/",
-});
+  }),
+};
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   const orgJsonLd = buildOrganizationJsonLd();

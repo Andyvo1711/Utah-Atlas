@@ -10,7 +10,7 @@ export const SITE_DESCRIPTION =
   "Utah Atlas is a statewide editorial journal covering communities, public lands, business, travel, wellness, and culture across every region of Utah.";
 
 export function getSiteUrl(): string {
-  return safeString(process.env.NEXT_PUBLIC_SITE_URL, "http://localhost:3000").replace(/\/+$/, "");
+  return safeString(process.env.NEXT_PUBLIC_SITE_URL, "https://www.utahatlas.cloud").replace(/\/+$/, "");
 }
 
 interface BuildMetadataOptions {
