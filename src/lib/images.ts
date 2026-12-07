@@ -14,6 +14,11 @@ export function getSafeImage(value: unknown, orientation: "landscape" | "portrai
     return { src: fallback, isPlaceholder: true };
   }
 
+  // Files served from this site's own public/images folder.
+  if (value.startsWith("/images/")) {
+    return { src: value, isPlaceholder: false };
+  }
+
   try {
     const url = new URL(value);
     if (url.protocol === "https:" && ALLOWED_IMAGE_HOSTS.includes(url.hostname)) {
