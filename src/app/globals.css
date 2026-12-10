@@ -1,8 +1,8 @@
 @import "tailwindcss";
 
 @theme inline {
-  --color-paper: #f4f0e7;
-  --color-paper-light: #faf8f3;
+  --color-paper: #ffffff;
+  --color-paper-light: #f7f5f0;
   --color-stone: #d8cbb7;
   --color-stone-dark: #9d8f7b;
   --color-clay: #a65336;
