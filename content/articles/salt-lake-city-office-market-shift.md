@@ -6,7 +6,7 @@ date: "2026-07-08"
 author: "Utah Atlas Staff"
 category: "business"
 location: "Salt Lake City"
-image: "https://images.unsplash.com/photo-1444927714506-8492d94b5ba0?q=80&w=1600&auto=format&fit=crop"
+image: "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1600&auto=format&fit=crop"
 featured: false
 breaking: false
 tags:

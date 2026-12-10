@@ -6,7 +6,7 @@ date: "2026-07-20"
 author: "Utah Atlas Staff"
 category: "state"
 location: "Salt Lake City"
-image: "https://images.unsplash.com/photo-1444927714506-8492d94b5ba0?q=80&w=1600&auto=format&fit=crop"
+image: "https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=1600&auto=format&fit=crop"
 featured: false
 breaking: false
 tags:
