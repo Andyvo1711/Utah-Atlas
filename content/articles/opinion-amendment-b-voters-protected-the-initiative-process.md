@@ -28,4 +28,4 @@ This is an editorial opinion of the Utah Atlas Editorial Board.
 
 - [KUER: Amendment B results](https://www.kuer.org/politics-government/2026-11-03/election-2026-utah-results-amendment-b-fails-amendment-a)
 
-*Cover photo: "El Capitolio en Invierno.JPG" by Dxpichardo (CC BY-SA 3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:El_Capitolio_en_Invierno.JPG). Illustrative photo of the place or subject, not a photo of the event.*
+*Cover photo: "Salt Lake City Council Hall, Utah.jpg" by DuckWing57 (CC BY-SA 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Salt_Lake_City_Council_Hall,_Utah.jpg). Illustrative photo of the place or subject, not a photo of the event.*

@@ -26,4 +26,4 @@ The Cougars will look to finish the regular season strong and keep their playoff
 - [Deseret News: BYU football](https://www.deseret.com/sports/byu/)
 - [Salt Lake Tribune: BYU](https://www.sltrib.com/sports/byu/)
 
-*Cover photo: "Abigail Keenan 2014 (Unsplash).jpg" by Abigail  Keenan akeenster (CC0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Abigail_Keenan_2014_(Unsplash).jpg). Illustrative photo of the place or subject, not a photo of the event.*
+*Cover photo: "Lavell Edwards Stadium BYU.jpeg" by Georgel912 (CC BY 3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lavell_Edwards_Stadium_BYU.jpeg). Illustrative photo of the place or subject, not a photo of the event.*

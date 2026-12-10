@@ -27,4 +27,4 @@ Park City Mountain's opening day is November 20.
 
 - [KPCW: Park City Mountain announces 'Larger Than Life' brand](https://www.kpcw.org/ski-resorts/2026-09-01/park-city-mountain-announces-larger-than-life-brand)
 
-*Cover photo: "Park City Mountain Resort King Con Express 4.jpg" by Leijurv (CC BY-SA 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Park_City_Mountain_Resort_King_Con_Express_4.jpg). Illustrative photo of the place or subject, not a photo of the event.*
+*Cover photo: "Main Street Park City Utah.JPG" by Mrs keyser soze (CC BY-SA 3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Main_Street_Park_City_Utah.JPG). Illustrative photo of the place or subject, not a photo of the event.*

@@ -28,4 +28,4 @@ If you notice sudden or patchy shedding, talk with a clinician, since thyroid co
 - [American Academy of Dermatology: Hair loss](https://www.aad.org/public/diseases/hair-loss)
 - [NIH Office of Dietary Supplements: Biotin](https://ods.od.nih.gov/factsheets/Biotin-HealthProfessional/)
 
-*Cover photo: "- EU2024BE 240408 Informal meeting of Agriculture Ministers Genk JNZT 0168 (53641199310).jpg" by Belgian Presidency of the Council of the EU 2024 from Belgium (CC BY 2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:-_EU2024BE_240408_Informal_meeting_of_Agriculture_Ministers_Genk_JNZT_0168_(53641199310).jpg). Illustrative photo of the place or subject, not a photo of the event.*
+*Cover photo: "3 types of lentil.jpg" by User:Justinc (CC BY-SA 2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:3_types_of_lentil.jpg). Illustrative photo of the place or subject, not a photo of the event.*

@@ -29,4 +29,4 @@ For Beaver County, the closure is an economic blow in a community already dealin
 - [KSL: Cottonwood Fire might set cost records after destroying southern Utah resort](https://www.ksl.com/article/51539013)
 - [Salt Lake Tribune: What's new, what's changed at Utah ski resorts](https://sltrib.com/news/environment/2026/11/19/whats-new-whats-changed-utah-ski/)
 
-*Cover photo: "180716-FS-Fishlake-JZ-002 (44682885254).jpg" by Intermountain Forest Service, USDA Region 4 Photography (Public domain), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:180716-FS-Fishlake-JZ-002_(44682885254).jpg). Illustrative photo of the place or subject, not a photo of the event.*
+*Cover photo: "Tushar Mountains - Mount Holly Cirque.jpg" by Derrellwilliams (CC0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Tushar_Mountains_-_Mount_Holly_Cirque.jpg). Illustrative photo of the place or subject, not a photo of the event.*

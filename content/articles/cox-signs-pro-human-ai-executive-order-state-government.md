@@ -29,4 +29,4 @@ Supporters say the order gives agencies a common framework as they adopt AI tool
 - [Utah Department of Commerce: Gov. Cox signs executive order on AI](https://commerce.utah.gov/2026/10/06/gov-cox-signs-executive-order-establishing-utahs-pro-human-approach-to-ai-in-state-government/)
 - [KSL: Utah governor signs order for 'pro-human' AI integration](https://www.ksl.com/article/51633013/utah-governor-signs-order-for-pro-human-ai-integration-into-state-government)
 
-*Cover photo: "Capitol at Sunset (30987750254).jpg" by Jeff Hitchcock from Seattle, WA, USA (CC BY 2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Capitol_at_Sunset_(30987750254).jpg). Illustrative photo of the place or subject, not a photo of the event.*
+*Cover photo: "Adobe in Utah (35849743926).jpg" by Ben P L (CC BY-SA 2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Adobe_in_Utah_(35849743926).jpg). Illustrative photo of the place or subject, not a photo of the event.*

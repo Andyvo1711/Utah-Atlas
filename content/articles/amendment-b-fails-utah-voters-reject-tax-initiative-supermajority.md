@@ -32,4 +32,4 @@ Utah Atlas will update this story when the state certifies the final results.
 - [Salt Lake Tribune: Utah 2026 election results](https://sltrib.com/news/politics/2026/11/03/utah-2026-election-results/)
 - [MultiState: Utah Amendment B](https://www.multistate.us/elections/ballot-measures/utah/2026-constitutional-amendment-b-245)
 
-*Cover photo: "2025-05-27-201805 USA Utah Salt Lake City 1357.5.jpg" by Hansueli Krapf (CC BY-SA 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2025-05-27-201805_USA_Utah_Salt_Lake_City_1357.5.jpg). Illustrative photo of the place or subject, not a photo of the event.*
+*Cover photo: "Senate Chamber of Utah (2).jpg" by Supercarwaar (CC BY-SA 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Senate_Chamber_of_Utah_(2).jpg). Illustrative photo of the place or subject, not a photo of the event.*

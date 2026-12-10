@@ -27,4 +27,4 @@ Operators say they cannot control the weather, but they can prepare for variabil
 
 - [KPCW: Ski resorts](https://www.kpcw.org/ski-resorts)
 
-*Cover photo: "2019 Park City, Utah 03.jpg" by Farragutful (CC BY-SA 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2019_Park_City,_Utah_03.jpg). Illustrative photo of the place or subject, not a photo of the event.*
+*Cover photo: "After the snow Main Street, Park City, Utah United States - panoramio (1).jpg" by Michelle Maria (CC BY 3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:After_the_snow_Main_Street,_Park_City,_Utah_United_States_-_panoramio_(1).jpg). Illustrative photo of the place or subject, not a photo of the event.*

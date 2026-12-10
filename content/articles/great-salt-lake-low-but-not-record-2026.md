@@ -28,4 +28,4 @@ Antelope Island State Park, which sits in the lake and is a major draw for Utah'
 - [KSL: Great Salt Lake not expected to hit new low in 2026](https://www.ksl.com/article/51608920)
 - [Gardner Institute: Great Salt Lake ends 2025 water year at third lowest](https://gardner.utah.edu/news/great-salt-lake-ends-2025-water-year-at-third-lowest-level-on-record-as-recovery-work-continue/)
 
-*Cover photo: "Great Salt Lake (MODIS).jpg" by MODIS Land Rapid Response Team, NASA GSFC (Public domain), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Great_Salt_Lake_(MODIS).jpg). Illustrative photo of the place or subject, not a photo of the event.*
+*Cover photo: "Farmington Bay, Antelope Island and the Great Salt Lake.jpg" by pedrik (CC BY 2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Farmington_Bay,_Antelope_Island_and_the_Great_Salt_Lake.jpg). Illustrative photo of the place or subject, not a photo of the event.*

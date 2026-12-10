@@ -28,4 +28,4 @@ Fall color season in the Fishlake region, one of Utah's best aspen areas, drew a
 - [KUTV: Forest closure lifts two months after Cottonwood Fire](https://kutv.com/news/wildfire/forest-closures-lift-two-months-after-destructive-cottonwood-fire-ignited-in-southern-utah)
 - [USFS Fishlake alerts](https://www.fs.usda.gov/r04/fishlake/alerts/beaver-canyon-corridor-sr-153-road-status)
 
-*Cover photo: "180716-FS-Fishlake-JZ-003 (30467076337).jpg" by Intermountain Forest Service, USDA Region 4 Photography (Public domain), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:180716-FS-Fishlake-JZ-003_(30467076337).jpg). Illustrative photo of the place or subject, not a photo of the event.*
+*Cover photo: "Disk2uptooctober11 426.JPG" by Scenic25 (CC0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Disk2uptooctober11_426.JPG). Illustrative photo of the place or subject, not a photo of the event.*

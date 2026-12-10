@@ -29,4 +29,4 @@ The Forest Service lifted its broad forest closure about two months after the fi
 - [USFS Fishlake: Beaver Canyon corridor SR-153 road status](https://www.fs.usda.gov/r04/fishlake/alerts/beaver-canyon-corridor-sr-153-road-status)
 - [KSL: Wildfires continue to prompt closures across Utah](https://www.ksl.com/article/51593994)
 
-*Cover photo: "180716-FS-Fishlake-JZ-001 (30467078957).jpg" by Intermountain Forest Service, USDA Region 4 Photography (Public domain), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:180716-FS-Fishlake-JZ-001_(30467078957).jpg). Illustrative photo of the place or subject, not a photo of the event.*
+*Cover photo: "Kent's Lake Fishlake National Forest (11737970434).jpg" by Intermountain Forest Service, USDA Region 4 Photography (Public domain), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Kent%27s_Lake_Fishlake_National_Forest_(11737970434).jpg). Illustrative photo of the place or subject, not a photo of the event.*

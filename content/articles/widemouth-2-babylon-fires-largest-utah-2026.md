@@ -28,4 +28,4 @@ The fires have forced closures, damaged roads and led to flooding on burn scars.
 - [USU: Utah's 2026 fire season burned three times the norm](https://www.usu.edu/ilwa/reports/2026/land/1c-fire-season.php)
 - [KSL: Utah sets new record for woodland area lost to wildfires](https://www.ksl.com/article/utah-sets-new-record-for-woodland-area-lost-to-wildfires-by-a-wide-margin-u-researchers-say/51606308)
 
-*Cover photo: "20150719-FS-UNK-0006 (20350534115).jpg" by USDAgov (Public domain), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:20150719-FS-UNK-0006_(20350534115).jpg). Illustrative photo of the place or subject, not a photo of the event.*
+*Cover photo: "Richard Mountain fire.jpg" by Bureau of Land Management (Public domain), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Richard_Mountain_fire.jpg). Illustrative photo of the place or subject, not a photo of the event.*

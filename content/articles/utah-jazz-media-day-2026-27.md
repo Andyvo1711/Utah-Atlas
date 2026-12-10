@@ -26,4 +26,4 @@ Coverage focused on development of the young roster and expectations for improve
 - [Utah Jazz](https://www.nba.com/jazz/)
 - [Salt Lake Tribune: Jazz](https://www.sltrib.com/sports/jazz/)
 
-*Cover photo: "Crypto.com Arena interior 2023.jpg" by Troutfarm27 (CC BY-SA 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Crypto.com_Arena_interior_2023.jpg). Illustrative photo of the place or subject, not a photo of the event.*
+*Cover photo: "Delta Center 2023.jpg" by Lomrjyo (CC BY-SA 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Delta_Center_2023.jpg). Illustrative photo of the place or subject, not a photo of the event.*

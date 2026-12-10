@@ -26,4 +26,4 @@ The win extended RSL's season and set up a series with Vancouver.
 - [Real Salt Lake](https://www.rsl.com/)
 - [MLSsoccer.com](https://www.mlssoccer.com/)
 
-*Cover photo: "RSL Game Action.jpg" by Scott Catron (CC BY-SA 2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:RSL_Game_Action.jpg). Illustrative photo of the place or subject, not a photo of the event.*
+*Cover photo: "Portland Timbers vs Real Salt Lake, October 22, 2025 - 11.jpg" by Another Believer (CC BY-SA 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Portland_Timbers_vs_Real_Salt_Lake,_October_22,_2025_-_11.jpg). Illustrative photo of the place or subject, not a photo of the event.*

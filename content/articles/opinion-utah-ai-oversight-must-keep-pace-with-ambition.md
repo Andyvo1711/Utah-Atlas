@@ -28,4 +28,4 @@ This is an editorial opinion of the Utah Atlas Editorial Board.
 
 - [Route Fifty: Utah AI sandbox launches new health care pilots](https://www.route-fifty.com/artificial-intelligence/2026/10/utah-ai-sandbox-launches-new-health-care-pilots-question-marks/416668/)
 
-*Cover photo: "Front view of State Capitol Building.jpg" by Kiranedara (CC BY-SA 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Front_view_of_State_Capitol_Building.jpg). Illustrative photo of the place or subject, not a photo of the event.*
+*Cover photo: "Utah Valley University Wasatch Campus sign, Apr 16.jpg" by An Errant Knight (CC BY-SA 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Utah_Valley_University_Wasatch_Campus_sign,_Apr_16.jpg). Illustrative photo of the place or subject, not a photo of the event.*

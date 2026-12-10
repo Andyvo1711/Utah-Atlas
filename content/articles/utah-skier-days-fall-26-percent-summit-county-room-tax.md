@@ -28,4 +28,4 @@ Park City resort leaders have shared lessons from the season at industry events.
 - [KPCW: Ski season coverage](https://www.kpcw.org/ski-resorts)
 - [Salt Lake Tribune: What's new at Utah ski resorts](https://sltrib.com/news/environment/2026/11/19/whats-new-whats-changed-utah-ski/)
 
-*Cover photo: "2019 Park City, Utah 02.jpg" by Farragutful (CC BY-SA 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2019_Park_City,_Utah_02.jpg). Illustrative photo of the place or subject, not a photo of the event.*
+*Cover photo: "Park City Utah Aerial View in Winter 2024.jpg" by Everwest (CC BY 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Park_City_Utah_Aerial_View_in_Winter_2024.jpg). Illustrative photo of the place or subject, not a photo of the event.*

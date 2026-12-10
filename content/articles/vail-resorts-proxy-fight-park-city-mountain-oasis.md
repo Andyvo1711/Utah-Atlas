@@ -32,4 +32,4 @@ Reports have not yet confirmed an outcome.
 - [TownLift: Hedge fund nominates two Park City skiers in Vail proxy fight](https://townlift.com/2026/10/hedge-fund-nominates-two-park-city-skiers-in-vail-resorts-proxy-fight/)
 - [Unofficial Networks: Matthew Prince proxy battle comment](https://unofficialnetworks.com/2026/11/17/matthew-prince-proxy-battle-comment/)
 
-*Cover photo: "Park City Mountain Resort Combustion Run.jpg" by Leijurv (CC BY-SA 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Park_City_Mountain_Resort_Combustion_Run.jpg). Illustrative photo of the place or subject, not a photo of the event.*
+*Cover photo: "South at Old Town Transit Center in Park City, Utah, Sep 14.jpg" by An Errant Knight (CC BY-SA 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:South_at_Old_Town_Transit_Center_in_Park_City,_Utah,_Sep_14.jpg). Illustrative photo of the place or subject, not a photo of the event.*

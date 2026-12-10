@@ -28,4 +28,4 @@ The debate comes as federal AI policy is unsettled and states experiment with th
 - [Salt Lake Tribune: Utah is testing AI regulation](https://www.sltrib.com/news/2026/09/20/utah-is-testing-ai-regulation/)
 - [Utah Department of Commerce: Regulatory relief process](https://commerce.utah.gov/ai/regulatory-relief/regulatory-relief-process/)
 
-*Cover photo: "Capitol Building from south view.jpg" by Kiranedara (CC BY-SA 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Capitol_Building_from_south_view.jpg). Illustrative photo of the place or subject, not a photo of the event.*
+*Cover photo: "Salt Lake City, Utah, United States skyline.jpg" by 888emmanuelc888 (CC BY 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Salt_Lake_City,_Utah,_United_States_skyline.jpg). Illustrative photo of the place or subject, not a photo of the event.*

@@ -28,4 +28,4 @@ If you or a child is in crisis, call or text 988, the Suicide and Crisis Lifelin
 - [Intermountain Health](https://intermountainhealthcare.org/)
 - [SafeUT](https://healthcare.utah.edu/huntsman-mental-health-institute/get-help/safeut)
 
-*Cover photo: "Lehi City (40825415880).jpg" by Ben P L from Provo, USA (CC BY-SA 2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lehi_City_(40825415880).jpg). Illustrative photo of the place or subject, not a photo of the event.*
+*Cover photo: "Lehi Station passenger platform, from the northwest.JPG" by An Errant Knight (CC BY-SA 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lehi_Station_passenger_platform,_from_the_northwest.JPG). Illustrative photo of the place or subject, not a photo of the event.*

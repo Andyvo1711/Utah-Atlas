@@ -28,4 +28,4 @@ Utah Atlas will follow the proposal as the Salt Lake City Department of Airports
 - [Salt Lake City Department of Airports](https://slcairport.com/)
 - [KSL](https://www.ksl.com/)
 
-*Cover photo: "Salt Lake City International Airport SLC.jpg" by Ron Reiring (CC BY 2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Salt_Lake_City_International_Airport_SLC.jpg). Illustrative photo of the place or subject, not a photo of the event.*
+*Cover photo: "Salt Lake City Airport Aerial.jpg" by formulanone (CC BY-SA 2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Salt_Lake_City_Airport_Aerial.jpg). Illustrative photo of the place or subject, not a photo of the event.*

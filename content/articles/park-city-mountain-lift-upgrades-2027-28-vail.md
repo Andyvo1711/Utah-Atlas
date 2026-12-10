@@ -29,4 +29,4 @@ Park City Mountain will open its 2026-27 season on November 20, the first of Uta
 - [TownLift: Vail targets 2027-28 for lift upgrades](https://townlift.com/tag/vail-resorts/)
 - [KPCW: Park City Mountain announces 'Larger Than Life' brand](https://www.kpcw.org/ski-resorts/2026-09-01/park-city-mountain-announces-larger-than-life-brand)
 
-*Cover photo: "Park City Mountain Resort King Con Express 3.jpg" by Leijurv (CC BY-SA 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Park_City_Mountain_Resort_King_Con_Express_3.jpg). Illustrative photo of the place or subject, not a photo of the event.*
+*Cover photo: "Park City Ski Resort (6856251934).jpg" by InSapphoWeTrust from Los Angeles, California, USA (CC BY-SA 2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Park_City_Ski_Resort_(6856251934).jpg). Illustrative photo of the place or subject, not a photo of the event.*

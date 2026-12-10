@@ -28,4 +28,4 @@ Skiers should check the resort's snow report for lift and trail status.
 - [KPCW: Park City Mountain announces opening day](https://www.kpcw.org/ski-resorts)
 - [KPCW: Utah drought coverage](https://www.kpcw.org/state-regional/2026-04-30/a-utah-emergency-drought-declaration-is-coming-fairly-soon-says-gov-cox)
 
-*Cover photo: "Park City Mountain Resort King Con Express 6.jpg" by Leijurv (CC BY-SA 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Park_City_Mountain_Resort_King_Con_Express_6.jpg). Illustrative photo of the place or subject, not a photo of the event.*
+*Cover photo: "Park City Mountain Resort Silver Star Chair And Mountain Village.jpg" by Leijurv (CC BY-SA 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Park_City_Mountain_Resort_Silver_Star_Chair_And_Mountain_Village.jpg). Illustrative photo of the place or subject, not a photo of the event.*

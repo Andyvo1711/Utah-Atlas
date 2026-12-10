@@ -27,4 +27,4 @@ The report was a prelude to the Institute's fall housing findings and November e
 
 - [Utah Business: Utah economy shows resilience amid slower national growth](https://www.utahbusiness.com/press-releases/2026/09/10/utah-economy-shows-resilience-amid-slower-national-growth-chamber-policy-institute/)
 
-*Cover photo: "Lehi City (40825415880).jpg" by Ben P L from Provo, USA (CC BY-SA 2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lehi_City_(40825415880).jpg). Illustrative photo of the place or subject, not a photo of the event.*
+*Cover photo: "Jan 14 06 400 South Salt Lake City UT USA.JPG" by User:Apollomelos~commonswiki (Public domain), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Jan_14_06_400_South_Salt_Lake_City_UT_USA.JPG). Illustrative photo of the place or subject, not a photo of the event.*

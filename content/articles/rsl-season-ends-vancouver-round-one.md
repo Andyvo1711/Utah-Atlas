@@ -26,4 +26,4 @@ The club now turns to roster decisions and the offseason.
 - [Real Salt Lake](https://www.rsl.com/)
 - [MLSsoccer.com](https://www.mlssoccer.com/)
 
-*Cover photo: "Rio Tinto Stadium entrance, Apr 16.jpg" by An Errant Knight (CC BY-SA 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rio_Tinto_Stadium_entrance,_Apr_16.jpg). Illustrative photo of the place or subject, not a photo of the event.*
+*Cover photo: "BC Place, Vancouver, south view 20240901 1.jpg" by DXR (CC BY-SA 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:BC_Place,_Vancouver,_south_view_20240901_1.jpg). Illustrative photo of the place or subject, not a photo of the event.*

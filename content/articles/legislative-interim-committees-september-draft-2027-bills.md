@@ -31,4 +31,4 @@ Lawmakers will continue meeting monthly through the fall. The 2027 session begin
 - [Utah Association of Special Districts: September 2026 interim schedule](https://www.uasd.org/september-2026-interim-committee-schedules-and-agendas)
 - [Utah Legislature: Revenue and Taxation Interim Committee](https://le.utah.gov/Interim/2026/html/00002301.htm)
 
-*Cover photo: "Anti-police graffiti at the Utah State Capitol Building, May 29, 2020 during the George Floyd protests.jpg" by Photo by Tech. Sgt. Joe Davis (Public domain), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Anti-police_graffiti_at_the_Utah_State_Capitol_Building,_May_29,_2020_during_the_George_Floyd_protests.jpg). Illustrative photo of the place or subject, not a photo of the event.*
+*Cover photo: "Utah House of Representatives (2021).jpeg" by Utah Reps (Public domain), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Utah_House_of_Representatives_(2021).jpeg). Illustrative photo of the place or subject, not a photo of the event.*

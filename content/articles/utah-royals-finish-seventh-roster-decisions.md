@@ -26,4 +26,4 @@ Contract decisions and the offseason draft are among the upcoming steps.
 - [Utah Royals](https://www.utahroyalsfc.com/)
 - [NWSL](https://www.nwslsoccer.com/)
 
-*Cover photo: "Rio Tinto Stadium (9467294883).jpg" by Ray Terrill (CC BY-SA 2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rio_Tinto_Stadium_(9467294883).jpg). Illustrative photo of the place or subject, not a photo of the event.*
+*Cover photo: "0811 - Rio Tinto Stadium.jpg" by Scott Catron (CC BY-SA 3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:0811_-_Rio_Tinto_Stadium.jpg). Illustrative photo of the place or subject, not a photo of the event.*

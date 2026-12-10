@@ -32,4 +32,4 @@ The outcome closes one chapter of a long legal fight over how Utah draws its con
 - [KUER: 1st District results](https://www.kuer.org/politics-government/2026-11-03/election-2026-utah-results-1st-district-ben-mcadams-riley-owen)
 - [Utah News Dispatch: Federal panel denies bid to overturn Utah's congressional map](https://utahnewsdispatch.com/2026/02/23/redistricting-federal-panel-denies-bid-to-overturn-utah-congressional-map/)
 
-*Cover photo: "2021 Utah State Capitol.jpg" by Farragutful (CC BY-SA 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:2021_Utah_State_Capitol.jpg). Illustrative photo of the place or subject, not a photo of the event.*
+*Cover photo: "Rotunda chandelier, Utah State Capitol in Salt Lake City, Utah.jpg" by David Jolley (CC BY 3.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Rotunda_chandelier,_Utah_State_Capitol_in_Salt_Lake_City,_Utah.jpg). Illustrative photo of the place or subject, not a photo of the event.*

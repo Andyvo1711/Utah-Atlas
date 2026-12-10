@@ -28,4 +28,4 @@ This is an editorial opinion of the Utah Atlas Editorial Board.
 
 - [KUER: Utah's Mighty 5 summer tourism, international slump](https://www.kuer.org/business-economy/2026-11-02/utah-mighty-5-national-parks-summer-tourism-international-slump)
 
-*Cover photo: "Checkers anyone.jpg" by Kirt Edblom (CC BY-SA 2.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Checkers_anyone.jpg). Illustrative photo of the place or subject, not a photo of the event.*
+*Cover photo: "Moab, Utah downtown.jpg" by Quintin Soloviev (CC BY 4.0), via [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Moab,_Utah_downtown.jpg). Illustrative photo of the place or subject, not a photo of the event.*
