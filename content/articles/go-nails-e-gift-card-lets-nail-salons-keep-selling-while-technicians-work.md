@@ -4,7 +4,7 @@ slug: "go-nails-e-gift-card-lets-nail-salons-keep-selling-while-technicians-work
 excerpt: "Online gift card sales need no front desk help, giving nail salons a digital way to improve cash flow, loyalty and customer reach."
 category: "business"
 date: "2026-11-23"
-image: "/images/go-nails-e-gift-card-b2b.jpg"
+image: "/images/go-nails-e-gift-card-b2b-16x9.jpg"
 featured: false
 breaking: false
 tags: []
