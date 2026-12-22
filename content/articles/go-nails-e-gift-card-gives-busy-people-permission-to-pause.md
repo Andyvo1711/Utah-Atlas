@@ -16,6 +16,8 @@ What could you give them that they would not already have bought? Perhaps time.
 
 The Go Nails E-Gift Card, a nail salon gift card delivered digitally, is a way to offer it.
 
+Mid-year is a good moment to look ahead to the holidays, before the shopping lists, gatherings and deadlines begin to pile up.
+
 ## A Reason to Stop for an Hour
 
 A manicure or pedicure requires sitting still, and that can feel wonderfully restorative.
