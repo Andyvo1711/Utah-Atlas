@@ -3,7 +3,7 @@ title: "Go Nails E-Gift Card Gives Busy People Permission to Pause"
 slug: "go-nails-e-gift-card-gives-busy-people-permission-to-pause"
 excerpt: "Busy people may want nothing more than permission to pause for beauty and self-care."
 category: "business"
-date: "2026-12-17"
+date: "2026-06-12"
 image: "/images/go-nails-e-gift-card-b2c-16x9.jpg"
 featured: false
 breaking: false
